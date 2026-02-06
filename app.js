@@ -14,7 +14,7 @@ if (process.env.NODE_ENV !== 'production') {
 
 // CORS Configuration
 const allowedOrigins = [
-    process.env.FRONTEND_URL || 'http://localhost:3000',
+    "https://fanciful-cat-665e53.netlify.app" || 'http://localhost:3000',
     'null',
 ];
 
